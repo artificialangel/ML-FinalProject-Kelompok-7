@@ -16,4 +16,4 @@ aaa
 
 ## Model
 
-[insert link google collab]
+Untuk implementasi kami menggunakan Jupyter Notebook yang berada dalam repository ini atau pada link [Google Collab berikut.](https://colab.research.google.com/drive/1PZN-Sczl-xNapoXJ4GCZUEJCeSpAftnX?usp=sharing)
